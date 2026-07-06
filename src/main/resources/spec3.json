@@ -1,0 +1,41 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "AntennoReportCode": "Report.ExternalId",
+      "Description": "Report.Description",
+      "AntennoReportCategoryName": "Report.Notes",
+      "Address": "Report.Address",
+      "ContactName": "Report.ContactName",
+      "ContactPhone": "Report.ContactPhone",
+      "ContactEmail": "Report.email",
+      "LocationLatitude": "Report.Location.Latitude",
+      "LocationLongitude": "Report.Location.Longitude",
+      "Attachments": {
+        "*": {
+          "FileName": "Report.Attachments[&1].FileName",
+          "FileData": "Report.Attachments[&1].FileData"
+        }
+      },
+      "*": "Report.AttributeData.&"
+    }
+  },
+  {
+    "operation": "modify-overwrite-beta",
+    "spec": {
+      "Report": {
+        "customer": "=concat(@(1,ContactName),' - ',@(1,ContactPhone))",
+        "Id": "@(1,ExternalId)"
+      }
+    }
+  },
+  {
+    "operation": "remove",
+    "spec": {
+      "Report": {
+        "ContactName": "",
+        "ContactPhone": ""
+      }
+    }
+  }
+]

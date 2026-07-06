@@ -1,0 +1,13 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "employees": {
+        "*": {
+          "name": "staff[&1].fullName",
+          "id": "staff[&1].empId"
+        }
+      }
+    }
+  }
+]

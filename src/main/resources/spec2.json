@@ -1,0 +1,17 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "departments": {
+        "*": {
+          "members": {
+            "*": {
+              "name": "allEmployees[].name",
+              "@(2,dept)": "allEmployees[&1].department"
+            }
+          }
+        }
+      }
+    }
+  }
+]

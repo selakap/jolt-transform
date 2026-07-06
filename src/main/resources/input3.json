@@ -1,0 +1,30 @@
+{
+  "AntennoReportCode": "AR19031729",
+  "Description": "This is a test report from Antenno",
+  "Address": "37 Oxford Street, London",
+  "ContactName": "Greg H",
+  "ContactPhone": "093031489",
+  "ContactEmail": "gregh@datacom.co.nz",
+  "AntennoReportCategoryCode": "ANIMAL",
+  "AntennoReportCategoryName": "Dog & animal issues",
+  "AntennoReportTypeCode": "DOG_ATK_RUSH",
+  "AntennoReportTypeName": "Dog attack or rushing",
+  "ServiceRequestTypeID": "11",
+  "ServiceRequestSubTypeID": "216",
+  "LocationLatitude": 51.5143039,
+  "LocationLongitude": -0.1498629,
+  "MapLink": "https://www.google.com/maps/search/?api=1&query=51.5143039,-0.1498629",
+  "DeviceContactHash": "-1882886126",
+  "ResponseLink": "https://sphere.antenno.co.nz/hash?url=/respond/AR19031729&tc=exampleshortname",
+  "NumberOfFiles": 1,
+  "Attachments": [
+    {
+      "FileName": "AR19031729-1.jpg",
+      "FileData": "/9j/4AAQSkZJRgABAQAAAQABAAD/"
+    },
+    {
+      "FileName": "AR19031729-2.jpg",
+      "FileData": "/9j/4AAQSkZJRgABAQAAAQABAAD/"
+    }
+  ]
+}

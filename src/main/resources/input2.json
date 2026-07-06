@@ -1,0 +1,17 @@
+{
+  "departments": [
+    {
+      "dept": "HR",
+      "members": [
+        { "name": "Alice" },
+        { "name": "Bob" }
+      ]
+    },
+    {
+      "dept": "IT",
+      "members": [
+        { "name": "Charlie" }
+      ]
+    }
+  ]
+}
